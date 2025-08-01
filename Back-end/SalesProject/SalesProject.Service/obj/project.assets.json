@@ -1,0 +1,144 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "SalesProject.Helper/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/SalesProject.Helper.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SalesProject.Helper.dll": {}
+        }
+      },
+      "SalesProject.Model/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/SalesProject.Model.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SalesProject.Model.dll": {}
+        }
+      },
+      "SalesProject.Repository/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "SalesProject.Helper": "1.0.0",
+          "SalesProject.Model": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/SalesProject.Repository.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/SalesProject.Repository.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SalesProject.Helper/1.0.0": {
+      "type": "project",
+      "path": "../SalesProject.Helper/SalesProject.Helper.csproj",
+      "msbuildProject": "../SalesProject.Helper/SalesProject.Helper.csproj"
+    },
+    "SalesProject.Model/1.0.0": {
+      "type": "project",
+      "path": "../SalesProject.Model/SalesProject.Model.csproj",
+      "msbuildProject": "../SalesProject.Model/SalesProject.Model.csproj"
+    },
+    "SalesProject.Repository/1.0.0": {
+      "type": "project",
+      "path": "../SalesProject.Repository/SalesProject.Repository.csproj",
+      "msbuildProject": "../SalesProject.Repository/SalesProject.Repository.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "SalesProject.Helper >= 1.0.0",
+      "SalesProject.Model >= 1.0.0",
+      "SalesProject.Repository >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Vanto\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Service\\SalesProject.Service.csproj",
+      "projectName": "SalesProject.Service",
+      "projectPath": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Service\\SalesProject.Service.csproj",
+      "packagesPath": "C:\\Users\\Vanto\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Service\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\Vanto\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Helper\\SalesProject.Helper.csproj": {
+              "projectPath": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Helper\\SalesProject.Helper.csproj"
+            },
+            "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Model\\SalesProject.Model.csproj": {
+              "projectPath": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Model\\SalesProject.Model.csproj"
+            },
+            "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Repository\\SalesProject.Repository.csproj": {
+              "projectPath": "C:\\Users\\Vanto\\source\\repos\\PersonalProjectSales\\Back-end\\SalesProject\\SalesProject.Repository\\SalesProject.Repository.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.100"
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
